@@ -12,7 +12,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background: linear-gradient(90deg, #a5b4fc, #93c5fd);
+  background: linear-gradient(180deg, #faf6f1, #f9f5ef);
 }
 
 .kanban {
@@ -348,3 +348,4 @@ body {
   transform: translateY(-2px);
   box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.15);
 }
+

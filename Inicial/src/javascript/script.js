@@ -145,7 +145,7 @@ function createTaskCard(taskData) {
                 <div class="content">
                     <div class="alltags">
                         <div class="prioridade"><div class="${taskData.priority}">${taskData.priority}</div></div>
-                        <div class="project-tag"><div class="high">${taskData.project}</div></div>
+                        <div class="project-tag"><div class="high">⚙️ ${taskData.project}</div></div>
                         <div class="tags"></div>
                         <div class="div">${taskData.date}</div>
                     </div>
@@ -280,3 +280,43 @@ taskForm.addEventListener("submit", (e) => {
   closeModal();
 });
 
+
+// Conecta os botões de editar e deletar dos cards já existentes no HTML
+document.querySelectorAll('.kanban-card').forEach(card => {
+  const editBtn = card.querySelector('.edit-task');
+  const deleteBtn = card.querySelector('.delete-task');
+
+  // 🟢 Editar task
+  if (editBtn) {
+    editBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      editingCard = card;
+      selectedColumn = card.closest(".kanban-column");
+
+      const taskInfo = {
+        title: card.querySelector(".registro-jwt").textContent,
+        description: card.querySelector(".implementar-a-funo").textContent,
+        priority: card.querySelector(".prioridade div").textContent,
+        project: card.querySelector(".project-tag div").textContent,
+        date: card.querySelector(".div").textContent,
+        rawDate: (() => {
+          const [d, m, y] = card.querySelector(".div").textContent.split("/");
+          return `${y}-${m}-${d}`;
+        })(),
+        assignee: card.querySelector(".gabrielbegodex").textContent,
+      };
+
+      openModal(taskInfo); // abre o modal com os dados da task
+    });
+  }
+
+  // 🔴 Deletar task
+  if (deleteBtn) {
+    deleteBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (confirm("Tem certeza que deseja excluir esta task?")) {
+        card.remove();
+      }
+    });
+  }
+});

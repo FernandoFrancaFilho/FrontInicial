@@ -67,7 +67,7 @@
         <div class="kanban-column" data-id="1">
             <div class="kanban-title">
                 <h2>
-                    Definindo
+                    To Do
                 </h2>
 
                 <button class="add-card">
@@ -76,59 +76,66 @@
             </div>
 
             <div class="kanban-cards" >
-                <div class="kanban-card" draggable="true">
-    		<div class="todobody">
-      			<div class="status">
-        				<div class="statusnormal">
-        				</div>
-      			</div>
-      			<div class="todo-content">
-        				<div class="content">
-          					<div class="alltags">
-            						<div class="prioridade">
-              							<div class="high">high</div>
-            						</div>
-            						<div class="project-tag">
-              							<div class="high">⚙️ Backend</div>
-            						</div>
-            						<div class="tags">
-            						</div>
-            						<div class="div">07/11/2025</div>
-          					</div>
-          					<div class="body">
-            						<div class="header">
-              							<div class="registro-jwt">Registro - JWT Auth</div>
-            						</div>
-            						<div class="implementar-a-funo">Implementar a função de registro no backend.</div>
-          					</div>
-        				</div>
-      			</div>
-    		</div>
-    		<div class="persons">
-      			<div class="personinproject">
-        				<div class="gabrielbegodex">@gabrielbegodex</div>
-      			</div>
-      			<div class="property-1default-personinproject">
-        				<div class="gabrielbegodex">@gabrielbegodex</div>
-      			</div>
-      			<div class="property-1default-personinproject">
-        				<div class="gabrielbegodex">@gabrielbegodex</div>
-      			</div>
-    		</div>
-    		<div class="actions">
-      			<div class="chat" id="chatContainer">
-        				<img class="chat-icon" alt="">
-        				
-        				<div class="property-1default-div">1</div>
-      			</div>
-      			<div class="actionbuttons">
-        				<div class="chat">
-          					<img class="chat-icon" alt="">
-          					
-          					<div class="property-1default-div">Project Scope</div>
-        				</div>
-      			</div>
-    		</div>
+                <div class="kanban-card" draggable="true" style="position: relative;">
+		<div class="todobody">
+			<div class="status"><div class="statusnormal"></div></div>
+			<div class="todo-content">
+			<div class="content">
+				<div class="alltags">
+				<div class="prioridade"><div class="high">high</div></div>
+				<div class="project-tag"><div class="high">⚙️ Backend</div></div>
+				<div class="tags"></div>
+				<div class="div">07/11/2025</div>
+				</div>
+				<div class="body">
+				<div class="header"><div class="registro-jwt">Definição de telas e interface</div></div>
+				<div class="implementar-a-funo">Idealização de wireframes com o cliente.</div>
+				</div>
+			</div>
+			</div>
+		</div>
+
+		<div class="persons">
+			<div class="personinproject"><div class="gabrielbegodex">@gabrielbegodex</div></div>
+		</div>
+
+		<div class="actions">
+			<div class="chat" id="chatContainer">
+			<img class="chat-icon" alt="">
+			<div class="property-1default-div">1</div>
+			</div>
+			<div class="actionbuttons">
+			<div class="chat">
+				<img class="chat-icon" alt="">
+				<div class="property-1default-div">Project Scope</div>
+			</div>
+			</div>
+		</div>
+			<!-- ✅ Botões de ação adicionados -->
+		<button class="delete-task" style="
+			position: absolute;
+			bottom: 35px;
+			right: 10px;
+			background: transparent;
+			border: none;
+			cursor: pointer;
+			color: #d9534f;
+			font-size: 16px;">
+			<i class="fa-solid fa-trash"></i>
+		</button>
+
+		<button class="edit-task" style="
+			position: absolute;
+			bottom: 8px;
+			right: 10px;
+			background: transparent;
+			border: none;
+			cursor: pointer;
+			color: #0275d8;
+			font-size: 16px;">
+			<i class="fa-solid fa-pen-to-square"></i>
+		</button>
+		</div>
   	</div>
             </div>
         </div>
@@ -137,7 +144,7 @@
         <div class="kanban-column" data-id="2">
             <div class="kanban-title">
                 <h2>
-                    A fazer
+                    Doing
                 </h2>
 
                 <button class="add-card">
@@ -145,60 +152,67 @@
                 </button>
             </div>
 
-            <div class="kanban-cards">
-                 <div class="kanban-card" draggable="true">
-    		<div class="todobody">
-      			<div class="status">
-        				<div class="statusnormal">
-        				</div>
-      			</div>
-      			<div class="todo-content">
-        				<div class="content">
-          					<div class="alltags">
-            						<div class="prioridade">
-              							<div class="high">high</div>
-            						</div>
-            						<div class="project-tag">
-              							<div class="high">⚙️ Backend</div>
-            						</div>
-            						<div class="tags">
-            						</div>
-            						<div class="div">07/11/2025</div>
-          					</div>
-          					<div class="body">
-            						<div class="header">
-              							<div class="registro-jwt">Registro - JWT Auth</div>
-            						</div>
-            						<div class="implementar-a-funo">Implementar a função de registro no backend.</div>
-          					</div>
-        				</div>
-      			</div>
-    		</div>
-    		<div class="persons">
-      			<div class="personinproject">
-        				<div class="gabrielbegodex">@gabrielbegodex</div>
-      			</div>
-      			<div class="property-1default-personinproject">
-        				<div class="gabrielbegodex">@gabrielbegodex</div>
-      			</div>
-      			<div class="property-1default-personinproject">
-        				<div class="gabrielbegodex">@gabrielbegodex</div>
-      			</div>
-    		</div>
-    		<div class="actions">
-      			<div class="chat" id="chatContainer">
-        				<img class="chat-icon" alt="">
-        				
-        				<div class="property-1default-div">1</div>
-      			</div>
-      			<div class="actionbuttons">
-        				<div class="chat">
-          					<img class="chat-icon" alt="">
-          					
-          					<div class="property-1default-div">Project Scope</div>
-        				</div>
-      			</div>
-    		</div>
+            <div class="kanban-cards" >
+                <div class="kanban-card" draggable="true" style="position: relative;">
+		<div class="todobody">
+			<div class="status"><div class="statusnormal"></div></div>
+			<div class="todo-content">
+			<div class="content">
+				<div class="alltags">
+				<div class="prioridade"><div class="high">high</div></div>
+				<div class="project-tag"><div class="high">⚙️ Frontend</div></div>
+				<div class="tags"></div>
+				<div class="div">07/11/2025</div>
+				</div>
+				<div class="body">
+				<div class="header"><div class="registro-jwt">Registro - JWT Auth</div></div>
+				<div class="implementar-a-funo">Implementar a função de registro no backend.</div>
+				</div>
+			</div>
+			</div>
+		</div>
+
+		<div class="persons">
+			<div class="personinproject"><div class="gabrielbegodex">@gabrielbegodex</div></div>
+		</div>
+
+		<div class="actions">
+			<div class="chat" id="chatContainer">
+			<img class="chat-icon" alt="">
+			<div class="property-1default-div">1</div>
+			</div>
+			<div class="actionbuttons">
+			<div class="chat">
+				<img class="chat-icon" alt="">
+				<div class="property-1default-div">Project Scope</div>
+			</div>
+			</div>
+		</div>
+			<!-- ✅ Botões de ação adicionados -->
+		<button class="delete-task" style="
+			position: absolute;
+			bottom: 35px;
+			right: 10px;
+			background: transparent;
+			border: none;
+			cursor: pointer;
+			color: #d9534f;
+			font-size: 16px;">
+			<i class="fa-solid fa-trash"></i>
+		</button>
+
+		<button class="edit-task" style="
+			position: absolute;
+			bottom: 8px;
+			right: 10px;
+			background: transparent;
+			border: none;
+			cursor: pointer;
+			color: #0275d8;
+			font-size: 16px;">
+			<i class="fa-solid fa-pen-to-square"></i>
+		</button>
+		</div>
                 </div>
             </div>
         </div>
@@ -207,7 +221,7 @@
         <div class="kanban-column" data-id="3">
             <div class="kanban-title">
                 <h2>
-                    Fazendo
+                    Done
                 </h2>
 
                 <button class="add-card">
@@ -215,59 +229,67 @@
                 </button>
             </div>
 
-            <div class="kanban-cards">
-                 <div class="kanban-card" draggable="true">
-    		<div class="todobody">
-      			<div class="status">
-        				<div class="statusnormal">
-        				</div>
-      			</div>
-      			<div class="todo-content">
-        				<div class="content">
-          					<div class="alltags">
-            						<div class="prioridade">
-              							<div class="high">high</div>
-            						</div>
-            						<div class="project-tag">
-              							<div class="high">⚙️ Backend</div>
-            						</div>
-            						<div class="tags">
-            						</div>
-            						<div class="div">07/11/2025</div>
-          					</div>
-          					<div class="body">
-            						<div class="header">
-              							<div class="registro-jwt">Registro - JWT Auth</div>
-            						</div>
-            						<div class="implementar-a-funo">Implementar a função de registro no backend.</div>
-          					</div>
-        				</div>
-      			</div>
-    		</div>
-    		<div class="persons">
-      			<div class="personinproject">
-        				<div class="gabrielbegodex">@gabrielbegodex</div>
-      			</div>
-      			<div class="property-1default-personinproject">
-        				<div class="gabrielbegodex">@gabrielbegodex</div>
-      			</div>
-      			<div class="property-1default-personinproject">
-        				<div class="gabrielbegodex">@gabrielbegodex</div>
-      			</div>
-    		</div>
-    		<div class="actions">
-      			<div class="chat" id="chatContainer">
-        				<img class="chat-icon" alt="">
-        				
-        				<div class="property-1default-div">1</div>
-      			</div>
-      			<div class="actionbuttons">
-        				<div class="chat">
-          					<img class="chat-icon" alt="">
-          					
-          					<div class="property-1default-div">Project Scope</div>
-        				</div>
-      			</div>
+            <div class="kanban-cards" >
+                <div class="kanban-card" draggable="true" style="position: relative;">
+		<div class="todobody">
+			<div class="status"><div class="statusnormal"></div></div>
+			<div class="todo-content">
+			<div class="content">
+				<div class="alltags">
+				<div class="prioridade"><div class="high">high</div></div>
+				<div class="project-tag"><div class="high">⚙️ Backend</div></div>
+				<div class="tags"></div>
+				<div class="div">07/11/2025</div>
+				</div>
+				<div class="body">
+				<div class="header"><div class="registro-jwt">Criar função de login</div></div>
+				<div class="implementar-a-funo">Implementar a função de login no backend.</div>
+				</div>
+			</div>
+			</div>
+		</div>
+
+		<div class="persons">
+			<div class="personinproject"><div class="gabrielbegodex">@gabrielbegodex</div></div>
+		</div>
+
+		<div class="actions">
+			<div class="chat" id="chatContainer">
+			<img class="chat-icon" alt="">
+			<div class="property-1default-div">1</div>
+			</div>
+			<div class="actionbuttons">
+			<div class="chat">
+				<img class="chat-icon" alt="">
+				<div class="property-1default-div">Project Scope</div>
+			</div>
+			</div>
+		</div>
+			<!-- ✅ Botões de ação adicionados -->
+		<button class="delete-task" style="
+			position: absolute;
+			bottom: 35px;
+			right: 10px;
+			background: transparent;
+			border: none;
+			cursor: pointer;
+			color: #d9534f;
+			font-size: 16px;">
+			<i class="fa-solid fa-trash"></i>
+		</button>
+
+		<button class="edit-task" style="
+			position: absolute;
+			bottom: 8px;
+			right: 10px;
+			background: transparent;
+			border: none;
+			cursor: pointer;
+			color: #0275d8;
+			font-size: 16px;">
+			<i class="fa-solid fa-pen-to-square"></i>
+		</button>
+		</div>
     		</div>
   	</div>
         </div>
